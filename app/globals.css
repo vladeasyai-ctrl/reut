@@ -4,7 +4,6 @@
   --ink: #221c17;
   --muted: #6e645b;
   --line: #e3d8c8;
-  --locked: #8c5344;
 }
 
 * {
@@ -23,37 +22,20 @@ body {
   color: var(--ink);
   font-family: var(--font-sans), "Segoe UI", sans-serif;
   font-size: 1.05rem;
-  line-height: 1.5;
+  line-height: 1.55;
 }
 
 .page {
   min-height: 100vh;
-  display: flex;
-  flex-direction: column;
 }
 
 main {
-  flex: 1;
-  display: flex;
-  align-items: center;
-  padding: 10vh 1.5rem 3rem;
+  padding: 8vh 1.5rem 4.5rem;
 }
 
 .letter {
-  width: min(36rem, 100%);
+  width: min(40rem, 100%);
   margin: 0 auto;
-}
-
-.kicker {
-  margin: 0 0 1.1rem;
-  font-size: 0.78rem;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--muted);
-}
-
-.kicker-locked {
-  color: var(--locked);
 }
 
 h1 {
@@ -66,68 +48,59 @@ h1 {
 }
 
 .note {
-  margin: 1.4rem 0 0;
+  margin: 1.35rem 0 0;
   max-width: 28rem;
-  font-size: 1.2rem;
-  line-height: 1.55;
+  font-size: 1.15rem;
   color: #3a332c;
 }
 
-.switcher {
+.tier {
+  margin-top: 2.6rem;
+  padding-top: 1.5rem;
   border-top: 1px solid var(--line);
-  padding: 1.15rem 1.5rem 1.6rem;
 }
 
-.switcher-label {
-  margin: 0 0 0.7rem;
-  text-align: center;
-  color: var(--muted);
-  font-size: 0.86rem;
+h2 {
+  margin: 0 0 1rem;
+  font-family: var(--font-serif), Georgia, "Times New Roman", serif;
+  font-weight: 500;
+  font-size: 1.35rem;
+  letter-spacing: 0.08em;
 }
 
-.switcher-row {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 0.55rem;
+ol {
+  margin: 0;
+  padding-left: 1.25rem;
 }
 
-form {
+li {
+  margin: 0 0 1.35rem;
+}
+
+li p,
+.empty {
   margin: 0;
 }
 
-button {
-  font: inherit;
-  font-size: 0.88rem;
-  color: var(--ink);
-  background: transparent;
-  border: 1px solid #d9cdb8;
-  border-radius: 999px;
-  padding: 0.45rem 0.9rem;
-  cursor: pointer;
+figure {
+  margin: 1rem 0 0;
 }
 
-button[aria-current="true"] {
-  background: var(--ink);
-  color: var(--paper);
-  border-color: var(--ink);
+img {
+  display: block;
+  width: min(100%, 28rem);
+  height: auto;
+  border-radius: 2px;
 }
 
-button.quiet {
+figcaption {
+  margin-top: 0.7rem;
+  max-width: 28rem;
   color: var(--muted);
-  border-color: transparent;
+  font-size: 0.92rem;
+  line-height: 1.45;
 }
 
-button:hover {
-  border-color: #b7aa96;
-}
-
-button.quiet:hover {
-  border-color: transparent;
-  color: var(--ink);
-}
-
-button:focus-visible {
-  outline: 2px solid var(--ink);
-  outline-offset: 2px;
+.empty {
+  color: var(--muted);
 }
