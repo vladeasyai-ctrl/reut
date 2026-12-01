@@ -1,0 +1,133 @@
+:root {
+  color-scheme: light;
+  --paper: #f4efe6;
+  --ink: #221c17;
+  --muted: #6e645b;
+  --line: #e3d8c8;
+  --locked: #8c5344;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans), "Segoe UI", sans-serif;
+  font-size: 1.05rem;
+  line-height: 1.5;
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  padding: 10vh 1.5rem 3rem;
+}
+
+.letter {
+  width: min(36rem, 100%);
+  margin: 0 auto;
+}
+
+.kicker {
+  margin: 0 0 1.1rem;
+  font-size: 0.78rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.kicker-locked {
+  color: var(--locked);
+}
+
+h1 {
+  margin: 0;
+  font-family: var(--font-serif), Georgia, "Times New Roman", serif;
+  font-weight: 460;
+  font-size: clamp(2.7rem, 7vw, 4.2rem);
+  line-height: 1.02;
+  letter-spacing: -0.03em;
+}
+
+.note {
+  margin: 1.4rem 0 0;
+  max-width: 28rem;
+  font-size: 1.2rem;
+  line-height: 1.55;
+  color: #3a332c;
+}
+
+.switcher {
+  border-top: 1px solid var(--line);
+  padding: 1.15rem 1.5rem 1.6rem;
+}
+
+.switcher-label {
+  margin: 0 0 0.7rem;
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.86rem;
+}
+
+.switcher-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.55rem;
+}
+
+form {
+  margin: 0;
+}
+
+button {
+  font: inherit;
+  font-size: 0.88rem;
+  color: var(--ink);
+  background: transparent;
+  border: 1px solid #d9cdb8;
+  border-radius: 999px;
+  padding: 0.45rem 0.9rem;
+  cursor: pointer;
+}
+
+button[aria-current="true"] {
+  background: var(--ink);
+  color: var(--paper);
+  border-color: var(--ink);
+}
+
+button.quiet {
+  color: var(--muted);
+  border-color: transparent;
+}
+
+button:hover {
+  border-color: #b7aa96;
+}
+
+button.quiet:hover {
+  border-color: transparent;
+  color: var(--ink);
+}
+
+button:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
