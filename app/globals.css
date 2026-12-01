@@ -4,6 +4,12 @@
   --ink: #221c17;
   --muted: #6e645b;
   --line: #e3d8c8;
+  --board: #2b2b2b;
+  --tile: #3a3a3a;
+  --tile-ink: #f6f1ea;
+  --s: #f15b5b;
+  --a: #f5a04a;
+  --b: #ffe14a;
 }
 
 * {
@@ -30,15 +36,12 @@ body {
 }
 
 main {
+  width: min(68rem, 100%);
+  margin: 0 auto;
   padding: 8vh 1.5rem 4.5rem;
 }
 
-.letter {
-  width: min(40rem, 100%);
-  margin: 0 auto;
-}
-
-h1 {
+.intro h1 {
   margin: 0;
   font-family: var(--font-serif), Georgia, "Times New Roman", serif;
   font-weight: 460;
@@ -47,60 +50,102 @@ h1 {
   letter-spacing: -0.03em;
 }
 
-.note {
-  margin: 1.35rem 0 0;
+.intro p {
+  margin: 1.15rem 0 0;
   max-width: 28rem;
   font-size: 1.15rem;
   color: #3a332c;
 }
 
-.tier {
-  margin-top: 2.6rem;
-  padding-top: 1.5rem;
-  border-top: 1px solid var(--line);
+.wishlist {
+  margin-top: 3.2rem;
 }
 
-h2 {
-  margin: 0 0 1rem;
+.wishlist h2 {
+  margin: 0;
   font-family: var(--font-serif), Georgia, "Times New Roman", serif;
   font-weight: 500;
-  font-size: 1.35rem;
-  letter-spacing: 0.08em;
+  font-size: 1.45rem;
 }
 
-ol {
-  margin: 0;
-  padding-left: 1.25rem;
+.wishlist-note {
+  margin: 0.45rem 0 1rem;
+  color: var(--muted);
 }
 
-li {
-  margin: 0 0 1.35rem;
+.tiers-scroll {
+  overflow-x: auto;
 }
 
-li p,
+.tiers {
+  width: 100%;
+  min-width: 46rem;
+  border-collapse: separate;
+  border-spacing: 0.45rem;
+  background: var(--board);
+  padding: 0.35rem;
+}
+
+.rank {
+  width: 4.6rem;
+  min-width: 4.6rem;
+  text-align: center;
+  vertical-align: middle;
+  font-family: var(--font-sans), "Segoe UI", sans-serif;
+  font-size: 1.7rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+.rank-s {
+  background: var(--s);
+}
+
+.rank-a {
+  background: var(--a);
+}
+
+.rank-b {
+  background: var(--b);
+  color: #221c17;
+}
+
+.item,
+.rest {
+  vertical-align: top;
+}
+
+.item {
+  background: var(--tile);
+}
+
+.rest {
+  background: var(--board);
+}
+
+.item {
+  width: 18rem;
+  padding: 0.75rem 0.85rem 0.9rem;
+  color: var(--tile-ink);
+}
+
+.item p,
 .empty {
   margin: 0;
 }
 
-figure {
-  margin: 1rem 0 0;
-}
-
-img {
+.item img {
   display: block;
-  width: min(100%, 28rem);
+  width: 100%;
   height: auto;
-  border-radius: 2px;
+  margin-bottom: 0.7rem;
 }
 
-figcaption {
-  margin-top: 0.7rem;
-  max-width: 28rem;
-  color: var(--muted);
-  font-size: 0.92rem;
-  line-height: 1.45;
+.rest {
+  width: auto;
 }
 
 .empty {
-  color: var(--muted);
+  color: #c8c2ba;
+  font-size: 0.95rem;
 }

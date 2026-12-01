@@ -16,7 +16,7 @@ const manrope = Manrope({
 
 export const metadata: Metadata = {
   title: "Uladzislau Reut",
-  description: "Список желаний Uladzislau Reut",
+  description: "Страница Uladzislau Reut",
 };
 
 export default function RootLayout({
