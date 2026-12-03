@@ -1,3 +1,29 @@
+function Wish({
+  id,
+  src,
+  caption,
+  detail,
+}: {
+  id: string;
+  src: string;
+  caption: string;
+  detail: string;
+}) {
+  return (
+    <td className="item">
+      <figure className="shot">
+        <div className="frame" tabIndex={0} aria-describedby={id}>
+          <img src={src} alt={caption} />
+          <p className="hover" id={id}>
+            {detail}
+          </p>
+        </div>
+        <figcaption>{caption}</figcaption>
+      </figure>
+    </td>
+  );
+}
+
 export default function HomePage() {
   return (
     <div className="page">
@@ -17,44 +43,43 @@ export default function HomePage() {
                   <th className="rank rank-s" scope="row">
                     S
                   </th>
-                  <td className="item">
-                    <img
-                      src="/pepsi-raspberry-case.svg"
-                      alt="Коробка жестяных банок Pepsi Raspberry и одна банка крупным планом"
-                    />
-                    <p>
-                      Ящик Pepsi со вкусом малины, в жестяных банках. На фото
-                      коробка Pepsi Raspberry: 24 банки по 330 мл, рядом одна
-                      банка крупным планом. На банках написано Raspberry
-                      Flavour.
-                    </p>
-                  </td>
-                  <td className="item">
-                    <p>
-                      Хороший нож и деревянная разделочная доска. Доска
-                      деревянная и небольшая, обычная разделочная, не огромная.
-                      Ему нравится готовить.
-                    </p>
-                  </td>
+                  <Wish
+                    id="pepsi"
+                    src="/pepsi-raspberry-case.svg"
+                    caption="Ящик Pepsi с малиной"
+                    detail="Ящик малиновой Pepsi в жестяных банках."
+                  />
+                  <Wish
+                    id="knife"
+                    src="/kitchen-knife.svg"
+                    caption="Хороший большой нож"
+                    detail="Ему нравится готовить, и он хочет хороший большой нож."
+                  />
+                  <Wish
+                    id="board"
+                    src="/wooden-board.svg"
+                    caption="Деревянная доска"
+                    detail="Средняя деревянная доска, не огромная. Ему нравится готовить."
+                  />
                   <td className="rest" />
                 </tr>
                 <tr>
                   <th className="rank rank-a" scope="row">
                     A
                   </th>
-                  <td className="item">
-                    <p>
-                      Сатуратор: устройство, которое ставят на бутылку. В неё
-                      добавляют сироп, например сироп Pepsi, и газируют напиток.
-                    </p>
-                  </td>
-                  <td className="rest" colSpan={2} />
+                  <Wish
+                    id="gazator"
+                    src="/bottle-carbonator.svg"
+                    caption="Газатор"
+                    detail="Устройство ставят на бутылку, добавляют сироп, например сироп Pepsi, и газируют напиток."
+                  />
+                  <td className="rest" colSpan={3} />
                 </tr>
                 <tr>
                   <th className="rank rank-b" scope="row">
                     B
                   </th>
-                  <td className="rest" colSpan={3}>
+                  <td className="rest" colSpan={4}>
                     <p className="empty">Пока пусто. Сюда добавится позже.</p>
                   </td>
                 </tr>
