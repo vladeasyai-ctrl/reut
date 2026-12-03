@@ -50,16 +50,10 @@ export default function HomePage() {
                     detail="Ящик малиновой Pepsi в жестяных банках."
                   />
                   <Wish
-                    id="knife"
-                    src="/kitchen-knife.svg"
-                    caption="Хороший большой нож"
-                    detail="Ему нравится готовить, и он хочет хороший большой нож."
-                  />
-                  <Wish
-                    id="board"
-                    src="/wooden-board.svg"
-                    caption="Деревянная доска"
-                    detail="Средняя деревянная доска, не огромная. Ему нравится готовить."
+                    id="utensils"
+                    src="/kitchen-utensils.svg"
+                    caption="Крутая кухонная утварь"
+                    detail="Главное — хороший большой нож и деревянная разделочная доска среднего размера. Ему нравится готовить."
                   />
                   <Wish
                     id="syrups"
@@ -79,13 +73,13 @@ export default function HomePage() {
                     caption="Газатор"
                     detail="Устройство ставят на бутылку, добавляют сироп, например сироп Pepsi, и газируют напиток."
                   />
-                  <td className="rest" colSpan={4} />
+                  <td className="rest" colSpan={3} />
                 </tr>
                 <tr>
                   <th className="rank rank-b" scope="row">
                     B
                   </th>
-                  <td className="rest" colSpan={5}>
+                  <td className="rest" colSpan={4}>
                     <p className="empty">Пока пусто. Сюда добавится позже.</p>
                   </td>
                 </tr>

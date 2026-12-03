@@ -36,7 +36,7 @@ body {
 }
 
 main {
-  width: min(92rem, 100%);
+  width: min(76rem, 100%);
   margin: 0 auto;
   padding: 8vh 1.5rem 4.5rem;
 }
@@ -79,7 +79,7 @@ main {
 
 .tiers {
   width: 100%;
-  min-width: 74rem;
+  min-width: 58rem;
   border-collapse: separate;
   border-spacing: 0.45rem;
   background: var(--board);
