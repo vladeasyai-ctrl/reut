@@ -61,6 +61,12 @@ export default function HomePage() {
                     caption="Деревянная доска"
                     detail="Средняя деревянная доска, не огромная. Ему нравится готовить."
                   />
+                  <Wish
+                    id="syrups"
+                    src="/coffee-syrups.svg"
+                    caption="Набор сиропов для кофе"
+                    detail="Очень понравился айс-кофе с бананом и карамелью в одном Starbucks в Берлине. Если кто-то захочет, было бы здорово узнать, как его делают, и купить подходящие ингредиенты. Казалось, это что-то своё, вроде сиропа white banana. Я один раз пытался разобраться."
+                  />
                   <td className="rest" />
                 </tr>
                 <tr>
@@ -73,13 +79,13 @@ export default function HomePage() {
                     caption="Газатор"
                     detail="Устройство ставят на бутылку, добавляют сироп, например сироп Pepsi, и газируют напиток."
                   />
-                  <td className="rest" colSpan={3} />
+                  <td className="rest" colSpan={4} />
                 </tr>
                 <tr>
                   <th className="rank rank-b" scope="row">
                     B
                   </th>
-                  <td className="rest" colSpan={4}>
+                  <td className="rest" colSpan={5}>
                     <p className="empty">Пока пусто. Сюда добавится позже.</p>
                   </td>
                 </tr>
